@@ -9,7 +9,7 @@ Check out the Table of Contents below to get started with the KinovaGrasping rep
 > * Test Case Analysis
 * Reinforcement Learning structure
 > * PID Controller (Naive, Expert)
-> * Training (Pre-training, Training, Evaluation)
-> * Testing
+> * Training (Pre-training, Training)
+> * Evaluation
 * Findings
 * Common issues + fixes
