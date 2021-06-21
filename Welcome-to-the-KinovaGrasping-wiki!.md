@@ -3,7 +3,7 @@ Check out the Table of Contents below to get started with the KinovaGrasping rep
 ## Table of Contents
 * Overview
 > * Getting Started
-> * Software setup
+> * [Software Setup](https://github.com/OSUrobotics/KinovaGrasping/wiki/Software-Setup)
 > * Running the code
 > * Development Strucutre
 > * Test Case Analysis
