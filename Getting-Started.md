@@ -5,9 +5,11 @@ Literature Review:
 **General Resources:**
 
 **DDPG**
-* Medium: <https://towardsdatascience.com/deep-deterministic-policy-gradients-explained-2d94655a9b7b>
-> This article breaks down the network setup and equations discussed in "Continuous Control With Deep Reinforcement Learning"
 * Research: <https://arxiv.org/abs/1509.02971>
+* This article breaks down the network setup and equations discussed in "Continuous Control With Deep Reinforcement Learning":
+  Medium: <https://towardsdatascience.com/deep-deterministic-policy-gradients-explained-2d94655a9b7b>
+
+
 
 **Reinforcement Learning (RL)**
 
