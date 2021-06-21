@@ -1,4 +1,4 @@
-Literature Review:
+**Literature Review:**
 * "Using Geometric Features to Represent Near-Contact Behavior in Robotic Grasping"
 * "Learning Near-Contact Grasping Strategies with DeepRL"
 
