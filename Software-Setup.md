@@ -4,9 +4,9 @@ Python (version 3.6+)
 Anaconda python package
 -   Go to this website : <https://www.anaconda.com/distribution/>
 -   Download the package that is compatible with your operating system 
-*     `Sudo chmod +x ./(filename)`
-*     `Sudo chmod +x ./Anaconda3-2019.07-Linux-x86_64.sh`
-*    `./(filename)`
+*    `Sudo chmod +x ./(filename)`
+     `Sudo chmod +x ./Anaconda3-2019.07-Linux-x86_64.sh`
+     `./(filename)`
 -   Follow the instructions on terminal, it will install automatically
 
 Mujoco (version 1.50) (Note: the python package of this version works for python 3++)
