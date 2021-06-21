@@ -1,5 +1,8 @@
 Each of the following commands will run a specific experiment type. Please replace the <saving_dir> with your desired saving directory name. 
 
+Experiment command line input structure:
+1. [Core command-line arguments](https://github.com/OSUrobotics/KinovaGrasping/wiki/Software-Setup)
+
 ## Core command-line arguments:
 
 **`--saving_dir`**: Saving directory name
@@ -11,6 +14,20 @@ Each of the following commands will run a specific experiment type. Please repla
 **`--with_grasp_reward`**: (True/False) Determines whether or not the grasp classifier reward is used within the reward calculation; default is False
 
 **`--with_orientation_noise`**: (True/False) Set to True to sample the initial hand-object coordinates from coordinate dataset WITH Hand Orientation Noise
+
+**`--max_episode`**: Maximum number of episodes to run
+
+**`--controller_type`**: Determine the type of controller to use for evaluation (`policy` OR `naive`, `expert`, `position-dependent`)
+
+**`--mode`**: Mode to run experiments with (`naive`, `position-dependent`, `expert`, `pre-train`, `train`, `eval`, `experiment`)
+
+> For generating controller experience, select: `naive`, `position-dependent`, or `expert`
+
+> For conducting policy learning, select: `pre-train` or `train`
+
+> To evaluate the controller or policy, select: `eval`
+
+To generate an experiment using the bootstrapped-experiment pipeline (OLD), select: `experiment` (You will also need to give the --exp_num)
 
 ## Experiment output:
 
