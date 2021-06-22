@@ -1,11 +1,11 @@
-Python (version 3.6+)
+**Python (version 3.6+)**
 - Download python (at least version 3.6 or higher) from: `https://www.python.org/downloads/`
 
-Pycharm (_recommended_ but not essential)
+**Pycharm (_recommended_ but not essential)**
 * Download the Community Edition: [Pycharm Download](https://www.jetbrains.com/pycharm/download/#section=windows)
 > Contains helpful editing, testing, and version control functions that can make code development more straight-forward
 
-Anaconda python package
+**Anaconda python package**
 -   Go to this website : <https://www.anaconda.com/distribution/>
 -   Download the package that is compatible with your operating system 
 * `Sudo chmod +x ./(filename)`
@@ -13,7 +13,7 @@ Anaconda python package
 * `./(filename)`
 -   Follow the instructions on terminal, it will install automatically
 
-Mujoco (version 1.50) (Note: the python package of this version works for python 3++)
+**Mujoco (version 1.50)** (Note: the python package of this version works for python 3++)
 -   <http://www.mujoco.org/> (Official website)
 -   <https://www.roboti.us/index.html> (all downloads)
 -   You will need to register a license key in order to get the simulation engine working. Register as a student and you will get 1 year of free license. Non-commercial license costs $500 for a research lab. (We might want to consider that if we are going to use it in the long run)
@@ -28,7 +28,7 @@ Mujoco (version 1.50) (Note: the python package of this version works for python
 -   `export MUJOCO_PY_MJPRO_PATH="/home/graspinglab/.mujoco/mjpro150"`
 -   Open up a terminal and use this command: `source ~/.bashrc`
 
-Mujoco-py (Version 1.50.1.0)
+**Mujoco-py** (Version 1.50.1.0)
 -   Python package developed by OpenAI
 -   Do not try pip install mujoco-py. It will not work.
 -   Download the source code from here:
