@@ -2,7 +2,7 @@
 
 **Follow the instructions below to get started.**
 
-**Step 1:** Review the [Documentation](https://drive.google.com/drive/folders/1cXE9fv62RXqZw_ew5HiIuCgz-M5L95ft?usp=sharing) 
+**Step 1:** Review the [Documentation](https://drive.google.com/drive/folders/1cXE9fv62RXqZw_ew5HiIuCgz-M5L95ft?usp=sharing)
 
 **Step 2:** Follow the [Software Setup](https://github.com/OSUrobotics/KinovaGrasping/wiki/Software-Setup) instructions
 
