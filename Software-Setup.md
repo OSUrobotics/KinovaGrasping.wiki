@@ -68,9 +68,13 @@ Now you can use mujoco with python by…
 import mujoco_py
 
 ### Get started with the KinovaGrasping repo
-After you have installed all required software, clone this repository to your local machine: `git clone git@github.com:OSUrobotics/KinovaGrasping.git`
+After you have installed all required software, clone this repository to your local machine:
 
-Open a terminal on your local machine, and change your directory to the location of the repo: `cd <local_machine_repo_path>/KinovaGrasping/`
+`git clone git@github.com:OSUrobotics/KinovaGrasping.git`
+
+Open a terminal on your local machine, and change your directory to the location of the repo:
+
+`cd <local_machine_repo_path>/KinovaGrasping/`
 
 You will start out on the master branch (Run `git branch` to see the branches on your local machine). This is the main version of the code that has been reviewed by those in the lab. Development is done using the `devel` branch, so you should first switch over to `devel` before making changes to the code (see below).
 
