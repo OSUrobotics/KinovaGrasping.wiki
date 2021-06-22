@@ -1,14 +1,14 @@
-**Python (version 3.6+)**
+### Python (version 3.6+)
 - Download python (at least version 3.6 or higher) from: `https://www.python.org/downloads/`
 
-**Pytorch (version 1.2.0)**
+### Pytorch (version 1.2.0)
 - [Pytorch 1.2.0](https://pytorch.org/)
 
-**Pycharm (_recommended_ but not essential)**
+### Pycharm (_recommended_ but not essential)
 * Download the Community Edition: [Pycharm Download](https://www.jetbrains.com/pycharm/download/#section=windows)
 > Contains helpful editing, testing, and version control functions that can make code development more straight-forward
 
-**Mujoco (version 1.50)** 
+### Mujoco (version 1.50)
 (Note: the python package of this version works for python 3++)
 -  http://www.mujoco.org/ (Official website)
 
@@ -49,7 +49,7 @@ To start, your `~/.mujoco/` directory should contain the mjpro150 folder and a c
 
 Your path variables should now be set, allowing mujoco_py (installed in the next step) to find the location of your Mujoco distribution.
 
-**Mujoco-py (version 1.50)**
+### Mujoco-py (version 1.50)
 
 Python package developed by OpenAI
 
