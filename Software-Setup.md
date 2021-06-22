@@ -11,17 +11,30 @@
 **Mujoco (version 1.50)** 
 (Note: the python package of this version works for python 3++)
 -  http://www.mujoco.org/ (Official website)
--  https://www.roboti.us/index.html (all downloads)
-1.  You will need to register a license key in order to get the simulation engine working.
-2.  After you obtain your license key (mjkey.txt), place one in /mjpro131/bin
-3.  Create a folder named .mujoco at your home directory
-Put your mjpro150 folder (NOT mjpro150_linux) and a duplicate of your license key mjkey.txt inside this folder
-    -  Now your ~/.mujoco directory will have both mjpro131 folder and mjkey.txt
-4.  Use your text editor to open ~/.bashrc, for example in terminal at home directory, type subl ~/.bashrc
-5.  Copy the following command at the end of the code (change “graspinglab” to your computer name)
-    -  export LD_LIBRARY_PATH="/home/graspinglab/.mujoco/mjpro150/bin:$LD_LIBRARY_PATH"
-    -  export MUJOCO_PY_MJKEY_PATH="/home/graspinglab/.mujoco/mjkey.txt"
-    -  export MUJOCO_PY_MJPRO_PATH="/home/graspinglab/.mujoco/mjpro150"
+
+1. Obtain a license key by filling out your information under the **MuJoCo Personal License: 1 year** section, and select _Student_ for the license type.
+   A license key from Mujoco should be sent to your email once your license request has been processed. This license will last for one year and is free 
+   for student use. Your license key will be sent as an attachment, called `mjkey.txt`.
+2. Once you have obtained your license key (`mjkey.txt`), download Mujoco version 1.50, referred to as Mjpro150, from the [Mujoco Downloads](https://www.roboti.us/index.html) page. Please download the appropriate Mjpro150 type based on your machine (win64, linux, osx).
+3. Within your home directory, create a folder called `.mujoco` (Example: `c:/Users/<user_name>/.mujoco`)
+4. Extract the contents of the downloaded Mjpro150.zip folder and place `mjpro150/` (NOT mjpro150_linux or mjpro150_win64)within your new `.mujoco` directory. You should now have: `<home_directory_path>/.mujoco/mjpro150/`
+5. Place a copy of your Mujoco license key (`mjkey.txt`) within `<home_directory_path>/.mujoco/` and `<home_directory_path>/.mujoco/mjpro150/bin/`
+6. Follow the rest of the installation instructions below based on your system type (Windows, Linux).
+
+**Installing on Windows**
+
+Set the path variables to be:
+set MUJOCO_PY_MJKEY_PATH=C:\Users\<user_name>\.mujoco\mjkey.txt
+set MUJOCO_PY_MUJOCO_PATH=C:\Users\<user_name>\.mujoco\mjpro150\bin
+set PATH=C:\Users\<user_name>\.mujoco\mjpro150\bin;%PATH%
+
+**Installing on Linux**
+To start, Your ~/.mujoco/ directory should contain the mjpro150 folder and a copy of the mjkey.txt
+1. Use your text editor to open ~/.bashrc, for example in terminal at home directory, type subl ~/.bashrc
+2. Copy the following command at the end of the code (change <graspinglab> to your computer name)
+    -  export LD_LIBRARY_PATH="/home/<graspinglab>/.mujoco/mjpro150/bin:$LD_LIBRARY_PATH"
+    -  export MUJOCO_PY_MJKEY_PATH="/home/<graspinglab>/.mujoco/mjkey.txt"
+    -  export MUJOCO_PY_MJPRO_PATH="/home/<graspinglab>/.mujoco/mjpro150"
 6.  Open up a terminal and use this command: source ~/.bashrc 
 
 **Mujoco-py (version 1.50)**
