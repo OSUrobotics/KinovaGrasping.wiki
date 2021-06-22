@@ -1,3 +1,5 @@
+Experiments are run using main_DDPGfD.py, which contains the main episode loop that controls the course of generating controller experience, conducting policy learning, and evaluating grasp trial performance. Follow the outline in the _Experiment run overview_ to see how to determine the correct commands to use for running your experiment with `python main_DDPGfD.py`
+
 ## Experiment run overview:
 1. [Core command-line arguments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#core-command-line-arguments)
 2. [Experiment output](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#Experiment-output)
@@ -27,7 +29,7 @@
 
 > To evaluate the controller or policy, select: `eval`
 
-To generate an experiment using the bootstrapped-experiment pipeline (OLD), select: `experiment` (You will also need to give the --exp_num)
+> To generate an experiment using the bootstrapped-experiment pipeline (OLD), select: `experiment` (You will also need to give the `--exp_num`)
 
 ## Experiment output:
 
@@ -80,13 +82,12 @@ The following are examples of training the policy with each of the variation inp
 python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_orientation_noise True --expert_replay_file_path "./experiments/position-dependent/with_noise/no_grasp/" --agent_replay_buffer_path “./experiments/pre-train/Pretrain_PD_Baseline_3k/replay_buffer/” --pretrain_policy_path “./experiments/pre-train/Pretrain_PD_Baseline_3k/policy/pre-train_DDPGfD_kinovaGrip” --max_episode 4000 --controller_type policy --mode train
 
 **Shapes + HOV:**
-`python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM, CylinderM, Vase1M --with_orientation_noise True --expert_replay_file_path "./experiments/position-dependent/with_noise/no_grasp/"`
-`--agent_replay_buffer_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/replay_buffer/" --pretrain_policy_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/policy/pre-train_DDPGfD_kinovaGrip" --max_episode 4000 --controller_type policy --mode train`
+
 
 **Sizes + HOV:**
-`python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeS, CubeM, CubeB --with_orientation_noise True --expert_replay_file_path "./experiments/position-dependent/with_noise/no_grasp/" --agent_replay_buffer_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/replay_buffer/" --pretrain_policy_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/policy/pre-train_DDPGfD_kinovaGrip" --max_episode 4000 --controller_type policy --mode train`
+
 
 **Orientations + HOV:**
-`python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation random --shapes CubeM --with_orientation_noise True --expert_replay_file_path "./experiments/position-dependent/with_noise/no_grasp/" --agent_replay_buffer_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/replay_buffer/" --pretrain_policy_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/policy/pre-train_DDPGfD_kinovaGrip" --max_episode 4000 --controller_type policy --mode train`
+
 
 ### Evaluation
