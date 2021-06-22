@@ -28,7 +28,7 @@
 -   `export MUJOCO_PY_MJPRO_PATH="/home/graspinglab/.mujoco/mjpro150"`
 -   Open up a terminal and use this command: `source ~/.bashrc`
 
-**Mujoco-py** (Version 1.50.1.0)
+**Mujoco-py (Version 1.50.1.0)**
 -   Python package developed by OpenAI
 -   Do not try pip install mujoco-py. It will not work.
 -   Download the source code from here:
