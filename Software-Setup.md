@@ -1,8 +1,10 @@
+Install each of the following (in-order) to set up the required software to run the KinovaGrasping code. 
+
 ### Python (version 3.6+)
 - Download python (at least version 3.6 or higher) from: `https://www.python.org/downloads/`
 
 ### Pytorch (version 1.2.0)
-- [Pytorch 1.2.0](https://pytorch.org/)
+- Follow the installation instructions found at: [Pytorch 1.2.0](https://pytorch.org/)
 
 ### Pycharm (_recommended_ but not essential)
 * Download the Community Edition: [Pycharm Download](https://www.jetbrains.com/pycharm/download/#section=windows)
