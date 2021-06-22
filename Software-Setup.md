@@ -35,6 +35,8 @@ Set the path variables to be (replace `<user_name>` to be your user profile name
 
 `set PATH=C:\Users\<user_name>\.mujoco\mjpro150\bin;%PATH%`
 
+Your path variables should now be set, allowing mujoco_py (installed in the next step) to find the location of your Mujoco distribution.
+
 **Installing on Linux**
 
 To start, your `~/.mujoco/` directory should contain the mjpro150 folder and a copy of the mjkey.txt
@@ -44,6 +46,8 @@ To start, your `~/.mujoco/` directory should contain the mjpro150 folder and a c
     -  `export MUJOCO_PY_MJKEY_PATH="/home/<graspinglab>/.mujoco/mjkey.txt"`
     -  `export MUJOCO_PY_MJPRO_PATH="/home/<graspinglab>/.mujoco/mjpro150"`
 6.  Open up a terminal and use this command: `source ~/.bashrc` 
+
+Your path variables should now be set, allowing mujoco_py (installed in the next step) to find the location of your Mujoco distribution.
 
 **Mujoco-py (version 1.50)**
 
