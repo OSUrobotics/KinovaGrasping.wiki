@@ -1,4 +1,6 @@
-Experiments are run using [main_DDPGfD.py](https://github.com/OSUrobotics/KinovaGrasping/blob/master/gym-kinova-gripper/main_DDPGfD.py), which contains the main episode loop that controls the course of generating controller experience, conducting policy learning, and evaluating grasp trial performance. Follow the outline in the _Experiment run overview_ to see how to determine the correct commands to use for running your experiment with `python main_DDPGfD.py`
+Experiments are run using [main_DDPGfD.py](https://github.com/OSUrobotics/KinovaGrasping/blob/master/gym-kinova-gripper/main_DDPGfD.py), which contains the main episode loop that controls the course of generating controller experience, conducting policy learning, and evaluating grasp trial performance. 
+
+Follow the outline in the _Experiment run overview_ to see how to determine the correct commands to use for running your experiment with `python main_DDPGfD.py`
 
 ## Experiment run overview:
 1. [Core command-line arguments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#core-command-line-arguments)
