@@ -24,18 +24,19 @@
 **Installing on Windows**
 
 Set the path variables to be:
-set MUJOCO_PY_MJKEY_PATH=C:\Users\<user_name>\.mujoco\mjkey.txt
-set MUJOCO_PY_MUJOCO_PATH=C:\Users\<user_name>\.mujoco\mjpro150\bin
-set PATH=C:\Users\<user_name>\.mujoco\mjpro150\bin;%PATH%
+`set MUJOCO_PY_MJKEY_PATH=C:\Users\<user_name>\.mujoco\mjkey.txt`
+`set MUJOCO_PY_MUJOCO_PATH=C:\Users\<user_name>\.mujoco\mjpro150\bin`
+`set PATH=C:\Users\<user_name>\.mujoco\mjpro150\bin;%PATH%`
 
 **Installing on Linux**
-To start, Your ~/.mujoco/ directory should contain the mjpro150 folder and a copy of the mjkey.txt
+
+To start, Your `~/.mujoco/` directory should contain the mjpro150 folder and a copy of the mjkey.txt
 1. Use your text editor to open ~/.bashrc, for example in terminal at home directory, type subl ~/.bashrc
 2. Copy the following command at the end of the code (change <graspinglab> to your computer name)
-    -  export LD_LIBRARY_PATH="/home/<graspinglab>/.mujoco/mjpro150/bin:$LD_LIBRARY_PATH"
-    -  export MUJOCO_PY_MJKEY_PATH="/home/<graspinglab>/.mujoco/mjkey.txt"
-    -  export MUJOCO_PY_MJPRO_PATH="/home/<graspinglab>/.mujoco/mjpro150"
-6.  Open up a terminal and use this command: source ~/.bashrc 
+    -  `export LD_LIBRARY_PATH="/home/<graspinglab>/.mujoco/mjpro150/bin:$LD_LIBRARY_PATH"`
+    -  `export MUJOCO_PY_MJKEY_PATH="/home/<graspinglab>/.mujoco/mjkey.txt"`
+    -  `export MUJOCO_PY_MJPRO_PATH="/home/<graspinglab>/.mujoco/mjpro150"`
+6.  Open up a terminal and use this command: `source ~/.bashrc` 
 
 **Mujoco-py (version 1.50)**
 
