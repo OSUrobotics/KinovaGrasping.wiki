@@ -67,4 +67,8 @@ https://github.com/openai/mujoco-py/releases/tag/1.50.1.0
 Now you can use mujoco with python by…
 import mujoco_py
 
-After you have these installed, clone this repository. To check that it is working, run /KinovaGrasping/gym-kinova-gripper/simple_rendering.py. This should show a rendering of the hand and object.
+After you have these installed, clone this repository to your local machine: 
+
+Development is done using the devel/ branch. 
+
+To check that it is working, run /KinovaGrasping/gym-kinova-gripper/simple_rendering.py. This should show a rendering of the hand and object.
