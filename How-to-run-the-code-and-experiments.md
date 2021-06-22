@@ -1,7 +1,7 @@
-Each of the following commands will run a specific experiment type. Please replace the <saving_dir> with your desired saving directory name. 
-
-Experiment command line input structure:
-1. [Core command-line arguments](https://github.com/OSUrobotics/KinovaGrasping/wiki/Software-Setup)
+## Experiment run overview:
+1. [Core command-line arguments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#core-command-line-arguments)
+2. [Experiment output](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#Experiment-output)
+3. [Example experiment runs](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#Example-experiment-runs)
 
 ## Core command-line arguments:
 
@@ -31,21 +31,62 @@ To generate an experiment using the bootstrapped-experiment pipeline (OLD), sele
 
 ## Experiment output:
 
-The output of each experiment can be found within `KinovaGrasping/gym-kinova-gripper/epxeriments/<mode>/<saving_dir>`, where the `<mode>` is determined by the type of experiment you are running.
-`KinovaGrasping/gym-kinova-gripper/epxeriments/<mode>/<saving_dir>`
+The output of each experiment can be found within `KinovaGrasping/gym-kinova-gripper/experiments/<mode>/<saving_dir>`, where the `<mode>` is determined by the type of experiment you are running.
 
+Within `KinovaGrasping/gym-kinova-gripper/experiments/<mode>/<saving_dir>`, the following folders will be generated during from an experiment run:
 
-## Controller data generation
+**`/output`**: Contains plots, data used for plotting, and policies from each evaluation point (if running a learning experiment)
+
+**`/output/boxplot/`**: Contains a boxplot displaying the distribution of reward values (finger, grasp, lift) over the course of the experiment
+
+**`/output/heatmap/`**: Contains heatmaps of the success rate per each initial object coordinate position over the evaluated grasp trials
+
+**`/output/results/`**: Contains the policy from each evaluation point -- this is the current policy at that point (_Not_ the best so far)
+
+**`/output/tensorboard/`**: Contains the tensorboard file; run `--logdir .` from this directory location to generate the tensorboard plot
+
+**`/policy`**: Contains the final (best) policy over the course of learning (if running a learning experiment) 
+
+**`/replay_buffer`**: Contains the replay buffer as a set of numpy arrays (state, action, next_state, etc.) from the course of the experiment
+
+## Example experiment runs:
+Each of the following commands will run a specific experiment type. Please replace the **`<saving_dir>`** with your desired saving directory name. 
+
+### Controller data generation
 **Constant-Speed Controller:**
 `python mainDDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_grasp_reward False --with_orientation_noise False --max_episode 5000 --controller_type naive --mode naive`
 
 **Variable-Speed Controller:**
 `python mainDDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_grasp_reward False --with_orientation_noise False --max_episode 5000 --controller_type position-dependent --mode position-dependent`
 
-## Pre-training
-`--saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_grasp_reward False --max_episode 3000 --controller_type policy --mode pre-train`
+### Pre-train
+When pre-training the policy, you may determine the source of the expert experience through the expert_replay_file_path.
 
-## Training
+**`--expert_replay_file_path`**: Path to the expert replay buffer (Controller experience) (Ex: `/experiments/position-dependent/`**<controller_saving_dir>**`/replay_buffer/`)
 
+`--saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --expert_replay_file_path "./experiments/position-dependent/no_noise/no_grasp/" --with_grasp_reward False --max_episode 3000 --controller_type policy --mode pre-train`
 
-## Evaluation
+### Train
+The following are examples of training the policy with each of the variation input types. For conducting a training experiment, you must determine the pre-trained policy, agent replay buffer, and expert replay buffer paths, otherwise they will set to `None`.
+
+**`--pretrain_policy_path`:** Path to the pre-trained policy (Ex: `/experiments/pre-train/`**<pre-train_saving_dir>**`/policy/`)
+
+**`--agent_replay_buffer_path`:** Path to the agent replay buffer (Pre-trained policy experience) (Ex: `/experiments/pre-train/`**<pre-train_saving_dir>**`/replay_buffer/`)
+
+**Randomly-initialized agent (Baseline):**
+`python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_orientation_noise False --expert_prob 0 --max_episode 10000 --controller_type policy --mode train`
+
+**Baseline + HOV:**
+python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_orientation_noise True --expert_replay_file_path "./experiments/position-dependent/with_noise/no_grasp/" --agent_replay_buffer_path “./experiments/pre-train/Pretrain_PD_Baseline_3k/replay_buffer/” --pretrain_policy_path “./experiments/pre-train/Pretrain_PD_Baseline_3k/policy/pre-train_DDPGfD_kinovaGrip” --max_episode 4000 --controller_type policy --mode train
+
+**Shapes + HOV:**
+`python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM, CylinderM, Vase1M --with_orientation_noise True --expert_replay_file_path "./experiments/position-dependent/with_noise/no_grasp/"`
+`--agent_replay_buffer_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/replay_buffer/" --pretrain_policy_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/policy/pre-train_DDPGfD_kinovaGrip" --max_episode 4000 --controller_type policy --mode train`
+
+**Sizes + HOV:**
+`python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeS, CubeM, CubeB --with_orientation_noise True --expert_replay_file_path "./experiments/position-dependent/with_noise/no_grasp/" --agent_replay_buffer_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/replay_buffer/" --pretrain_policy_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/policy/pre-train_DDPGfD_kinovaGrip" --max_episode 4000 --controller_type policy --mode train`
+
+**Orientations + HOV:**
+`python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation random --shapes CubeM --with_orientation_noise True --expert_replay_file_path "./experiments/position-dependent/with_noise/no_grasp/" --agent_replay_buffer_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/replay_buffer/" --pretrain_policy_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/policy/pre-train_DDPGfD_kinovaGrip" --max_episode 4000 --controller_type policy --mode train`
+
+### Evaluation
