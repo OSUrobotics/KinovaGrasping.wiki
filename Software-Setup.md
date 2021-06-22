@@ -1,6 +1,10 @@
 Python (version 3.6+)
 - Download python (at least version 3.6 or higher) from: `https://www.python.org/downloads/`
 
+Pycharm (_recommended_ but not essential)
+* Download the Community Edition: [Pycharm Download](https://www.jetbrains.com/pycharm/download/#section=windows)
+> Contains helpful editing, testing, and version control functions that can make code development more straight-forward
+
 Anaconda python package
 -   Go to this website : <https://www.anaconda.com/distribution/>
 -   Download the package that is compatible with your operating system 
