@@ -67,8 +67,21 @@ https://github.com/openai/mujoco-py/releases/tag/1.50.1.0
 Now you can use mujoco with python by…
 import mujoco_py
 
-After you have these installed, clone this repository to your local machine: 
+### Get started with the KinovaGrasping repo
+After you have installed all required software, clone this repository to your local machine: `git clone git@github.com:OSUrobotics/KinovaGrasping.git`
 
-Development is done using the devel/ branch. 
+Open a terminal on your local machine, and change your directory to the location of the repo: `cd <local_machine_repo_path>/KinovaGrasping/`
 
+You will start out on the master branch (Run `git branch` to see the branches on your local machine). This is the main version of the code that has been reviewed by those in the lab. Development is done using the `devel` branch, so you should first switch over to `devel` before making changes to the code (see below).
+
+**Switching to a local version of a remote branch:**
+First, to get the current branches, run: `git fetch`
+
+To make a local version of a remote branch on your local machine, run: `git checkout -b <branch_name> origin/<branch_name>`. This results in a local branch `<branch_name>` (with remote-tracking upstream to `origin/<branch_name>`). 
+
+In our case, we can start by switching to the devel branch through: `git checkout -b devel origin/devel`. Run `git branch` to see that we have now switched to a local version of the `devel` branch.
+ 
+To make a local version of a feature branch, use the same command as above with the name of the feature branch. (`git checkout -b <feature_branch> origin/<feature_branch>`)
+
+### After the software is installed and the repo is cloned on your local machine:
 To check that it is working, run /KinovaGrasping/gym-kinova-gripper/simple_rendering.py. This should show a rendering of the hand and object.
