@@ -22,12 +22,17 @@
 6. Follow the rest of the installation instructions below based on your system type (Windows, Linux).
 
 **Installing on Windows**
+
 To start, your `<home_directory_path>/.mujoco/` should contain the mjpro150 folder and a copy of the mjkey.txt.
-Now, we would like to add these paths to our environment varibles.
-[How to set a path variable on a Windows machine](https://helpdeskgeek.com/windows-10/add-windows-path-environment-variable/)
-Set the path variables to be:
+
+Now, we would like to add these paths to our environment variables: [How to set a path variable on a Windows machine](https://helpdeskgeek.com/windows-10/add-windows-path-environment-variable/)
+
+Set the path variables to be (replace `<user_name>` to be your user profile name):
+
 `set MUJOCO_PY_MJKEY_PATH=C:\Users\<user_name>\.mujoco\mjkey.txt`
+
 `set MUJOCO_PY_MUJOCO_PATH=C:\Users\<user_name>\.mujoco\mjpro150\bin`
+
 `set PATH=C:\Users\<user_name>\.mujoco\mjpro150\bin;%PATH%`
 
 **Installing on Linux**
