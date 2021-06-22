@@ -5,7 +5,7 @@ Follow the outline in the [Experiment Run Overview](https://github.com/OSUroboti
 # Experiment run overview:
 1. [Core command-line arguments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#core-command-line-arguments)
 2. [Experiment output](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#Experiment-output)
-3. [Example experiment runs](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#Example-experiment-runs)
+3. [Experiment run format](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#Experiment-run-format)
 
 # Core command-line arguments:
 
@@ -62,7 +62,7 @@ Within `KinovaGrasping/gym-kinova-gripper/experiments/<mode>/<saving_dir>`, the 
 
 **`/replay_buffer`**: Contains the replay buffer as a set of numpy arrays (state, action, next_state, etc.) from the course of the experiment
 
-# Example experiment runs:
+# Experiment run format:
 Each of the following commands will run a specific experiment type. Please replace the **`<saving_dir>`** with your desired saving directory name. 
 
 ## Controller data generation
