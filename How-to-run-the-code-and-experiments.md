@@ -30,11 +30,11 @@ Follow the outline in the [Experiment Run Overview](https://github.com/OSUroboti
 
 **`--max_episode`**: Maximum number of episodes to run
 
-**`--controller_type`**: Determine the type of controller to use for evaluation (`policy` OR `naive`, `expert`, `position-dependent`)
+**`--controller_type`**: Determine the type of controller to use for evaluation (`policy` OR `naive`, `position-dependent`, `combined`)
 
 **`--mode`**: Mode to run experiments with (`naive`, `position-dependent`, `expert`, `pre-train`, `train`, `eval`, `experiment`)
 
-> For generating controller experience, select: `naive`, `position-dependent`, or `expert`
+> For generating controller experience, select: `naive`, `position-dependent`, or `combined`
 
 > For conducting policy learning, select: `pre-train` or `train`
 
