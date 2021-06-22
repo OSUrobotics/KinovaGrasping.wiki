@@ -7,5 +7,5 @@
 > * PID Controllers
 > * Policy learning
 > * Evaluation
-* Findings
+* Software development structure
 * Common issues + fixes
