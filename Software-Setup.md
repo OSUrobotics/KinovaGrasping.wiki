@@ -10,8 +10,6 @@
 
 **Mujoco (version 1.50)** 
 (Note: the python package of this version works for python 3++)
-
-Mujoco: 
 -  http://www.mujoco.org/ (Official website)
 -  https://www.roboti.us/index.html (all downloads)
 1.  You will need to register a license key in order to get the simulation engine working.
