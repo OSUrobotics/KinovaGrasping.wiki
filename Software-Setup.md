@@ -61,8 +61,8 @@ Do not try pip install mujoco-py. It will not work.
 https://github.com/openai/mujoco-py/releases/tag/1.50.1.0
 
 2.  Untar / unzip the package 
-3.  cd mujoco-py-1.50.1.0
-4.  pip install -e. Or pip install --user -e. (if you are denied for not having permission) Or pip3 (if your pip is python 2).
+3.  `cd mujoco-py-1.50.1.0`
+4.  `pip install -e .` Or `pip install --user -e .` (if you are denied for not having permission) Or pip3 (if your pip is python 2).
 
 Now you can use mujoco with python by…
 `import mujoco_py`
