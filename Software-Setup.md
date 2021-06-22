@@ -22,7 +22,9 @@
 6. Follow the rest of the installation instructions below based on your system type (Windows, Linux).
 
 **Installing on Windows**
-
+To start, your `<home_directory_path>/.mujoco/` should contain the mjpro150 folder and a copy of the mjkey.txt.
+Now, we would like to add these paths to our environment varibles.
+[How to set a path variable on a Windows machine](https://helpdeskgeek.com/windows-10/add-windows-path-environment-variable/)
 Set the path variables to be:
 `set MUJOCO_PY_MJKEY_PATH=C:\Users\<user_name>\.mujoco\mjkey.txt`
 `set MUJOCO_PY_MUJOCO_PATH=C:\Users\<user_name>\.mujoco\mjpro150\bin`
@@ -30,7 +32,7 @@ Set the path variables to be:
 
 **Installing on Linux**
 
-To start, Your `~/.mujoco/` directory should contain the mjpro150 folder and a copy of the mjkey.txt
+To start, your `~/.mujoco/` directory should contain the mjpro150 folder and a copy of the mjkey.txt
 1. Use your text editor to open ~/.bashrc, for example in terminal at home directory, type subl ~/.bashrc
 2. Copy the following command at the end of the code (change <graspinglab> to your computer name)
     -  `export LD_LIBRARY_PATH="/home/<graspinglab>/.mujoco/mjpro150/bin:$LD_LIBRARY_PATH"`
