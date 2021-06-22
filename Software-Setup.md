@@ -21,7 +21,7 @@
 5. Place a copy of your Mujoco license key (`mjkey.txt`) within `<home_directory_path>/.mujoco/` and `<home_directory_path>/.mujoco/mjpro150/bin/`
 6. Follow the rest of the installation instructions below based on your system type (Windows, Linux).
 
-**Installing on Windows**
+**Setting Mujoco environment variables on Windows**
 
 To start, your `<home_directory_path>/.mujoco/` should contain the mjpro150 folder and a copy of the mjkey.txt.
 
@@ -37,7 +37,7 @@ Set the path variables to be (replace `<user_name>` to be your user profile name
 
 Your path variables should now be set, allowing mujoco_py (installed in the next step) to find the location of your Mujoco distribution.
 
-**Installing on Linux**
+**Setting Mujoco environment variables on Linux**
 
 To start, your `~/.mujoco/` directory should contain the mjpro150 folder and a copy of the mjkey.txt
 1. Use your text editor to open ~/.bashrc, for example in terminal at home directory, type subl ~/.bashrc
