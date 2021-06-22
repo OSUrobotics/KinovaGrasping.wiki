@@ -2,12 +2,12 @@ Experiments are run using [main_DDPGfD.py](https://github.com/OSUrobotics/Kinova
 
 Follow the outline in the [Experiment Run Overview](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#experiment-run-overview) to see how to determine the correct commands to use for running your experiment with `python main_DDPGfD.py`
 
-## Experiment run overview:
+# Experiment run overview:
 1. [Core command-line arguments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#core-command-line-arguments)
 2. [Experiment output](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#Experiment-output)
 3. [Example experiment runs](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#Example-experiment-runs)
 
-## Core command-line arguments:
+# Core command-line arguments:
 
 **`--saving_dir`**: Saving directory name
 
@@ -42,7 +42,7 @@ Follow the outline in the [Experiment Run Overview](https://github.com/OSUroboti
 
 > To generate an experiment using the bootstrapped-experiment pipeline (OLD), select: `experiment` (You will also need to give the `--exp_num`)
 
-## Experiment output:
+# Experiment output:
 
 The output of each experiment can be found within `KinovaGrasping/gym-kinova-gripper/experiments/<mode>/<saving_dir>`, where the `<mode>` is determined by the type of experiment you are running.
 
@@ -62,34 +62,43 @@ Within `KinovaGrasping/gym-kinova-gripper/experiments/<mode>/<saving_dir>`, the 
 
 **`/replay_buffer`**: Contains the replay buffer as a set of numpy arrays (state, action, next_state, etc.) from the course of the experiment
 
-## Example experiment runs:
+# Example experiment runs:
 Each of the following commands will run a specific experiment type. Please replace the **`<saving_dir>`** with your desired saving directory name. 
 
-### Controller data generation
-**Constant-Speed Controller:**
+## Controller data generation
+### Constant-Speed Controller:
 
 `python mainDDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_grasp_reward False --with_orientation_noise False --max_episode 5000 --controller_type naive --mode naive`
 
-**Variable-Speed Controller:**
+### Variable-Speed Controller:
 
 `python mainDDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_grasp_reward False --with_orientation_noise False --max_episode 5000 --controller_type position-dependent --mode position-dependent`
 
-### Pre-train
+## Pre-train
 When pre-training the policy, you may determine the source of the expert experience through the `--expert_replay_file_path`.
 
 `--saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --expert_replay_file_path "./experiments/position-dependent/no_noise/no_grasp/" --with_grasp_reward False --max_episode 3000 --controller_type policy --mode pre-train`
 
-### Train
-The following are examples of training the policy with each of the variation input types. For conducting a training experiment, you must determine the `pre-trained policy`, `agent replay buffer`, and `expert replay buffer paths`, otherwise they will set to `None`.
+## Train
+The following are examples of training the policy with each of the variation input types. For conducting a training experiment, you must determine the `pre-trained policy`, `agent replay buffer`, and `expert replay buffer paths`, otherwise they will be set to `None`.
 
-**Randomly-initialized agent (Baseline):**
-`python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_orientation_noise False` **--expert_prob 0** --`max_episode 10000 --controller_type policy --mode train`
+### Randomly-initialized agent Baseline + HOV:
 
-**Baseline + HOV:**
-python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_orientation_noise True --expert_replay_file_path "./experiments/<controller_name>/with_noise/no_grasp/" --agent_replay_buffer_path "./experiments/pre-train/<pre-train_saving_dir>/replay_buffer/" --pretrain_policy_path "./experiments/pre-train/<pre-train_saving_dir>/policy/pre-train_DDPGfD_kinovaGrip" --max_episode 4000 --controller_type policy --mode train
+**Input:** Medium Cube, Normal (0 deg.) hand orientation, With Hand Orientation Variation (HOV)
+
+`python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_orientation_noise False`**`--expert_prob 0`**--`max_episode 10000 --controller_type policy --mode train`
+
+### Baseline + HOV:
+
+**Input:** Medium Cube, Normal (0 deg.) hand orientation, With Hand Orientation Variation (HOV)
+
+`python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_orientation_noise True --expert_replay_file_path "./experiments/<controller_name>/with_noise/no_grasp/" --agent_replay_buffer_path "./experiments/pre-train/<pre-train_saving_dir>/replay_buffer/" --pretrain_policy_path "./experiments/pre-train/<pre-train_saving_dir>/policy/pre-train_DDPGfD_kinovaGrip" --max_episode 4000 --controller_type policy --mode train`
 
 **Shapes + HOV:**
 
+**Input:** Medium Cube, Med. Cylinder, Med. Vase Normal (0 deg.) hand orientation, With Hand Orientation Variation (HOV)
+
+`python main_DDPGfD.py --saving_dir <saving_dir_name> --hand_orientation normal --shapes CubeM --with_orientation_noise True --expert_replay_file_path "./experiments/<controller_name>/with_noise/no_grasp/" --agent_replay_buffer_path "./experiments/pre-train/<pre-train_saving_dir>/replay_buffer/" --pretrain_policy_path "./experiments/pre-train/<pre-train_saving_dir>/policy/pre-train_DDPGfD_kinovaGrip" --max_episode 4000 --controller_type policy --mode train`
 
 **Sizes + HOV:**
 
