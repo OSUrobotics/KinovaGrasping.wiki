@@ -1,4 +1,4 @@
-Install each of the following (in-order) to set up the required software needed to generate the Mujoco simulated grasp trials. 
+Install each of the following (in-order) to set up the required software needed to generate the Mujoco simulation. 
 
 ### Python (version 3.6+)
 - Download python (at least version 3.6 or higher) from: `https://www.python.org/downloads/`
