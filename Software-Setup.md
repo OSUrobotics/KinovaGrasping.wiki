@@ -67,6 +67,7 @@ https://github.com/openai/mujoco-py/releases/tag/1.50.1.0
 Now you can use mujoco with python by…
 import mujoco_py
 
+
 ### Get started with the KinovaGrasping repo
 After you have installed all required software, clone this repository to your local machine:
 
