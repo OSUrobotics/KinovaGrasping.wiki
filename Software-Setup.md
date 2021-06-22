@@ -75,6 +75,7 @@ Open a terminal on your local machine, and change your directory to the location
 You will start out on the master branch (Run `git branch` to see the branches on your local machine). This is the main version of the code that has been reviewed by those in the lab. Development is done using the `devel` branch, so you should first switch over to `devel` before making changes to the code (see below).
 
 **Switching to a local version of a remote branch:**
+
 First, to get the current branches, run: `git fetch`
 
 To make a local version of a remote branch on your local machine, run: `git checkout -b <branch_name> origin/<branch_name>`. This results in a local branch `<branch_name>` (with remote-tracking upstream to `origin/<branch_name>`). 
@@ -84,4 +85,4 @@ In our case, we can start by switching to the devel branch through: `git checkou
 To make a local version of a feature branch, use the same command as above with the name of the feature branch. (`git checkout -b <feature_branch> origin/<feature_branch>`)
 
 ### After the software is installed and the repo is cloned on your local machine:
-To check that it is working, run /KinovaGrasping/gym-kinova-gripper/simple_rendering.py. This should show a rendering of the hand and object.
+To check that the Mujoco simulation is working, run `python simple_rendering.py`, found within `KinovaGrasping/gym-kinova-gripper/`. This should show a rendering of the hand and object.
