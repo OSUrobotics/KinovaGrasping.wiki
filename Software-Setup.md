@@ -90,3 +90,5 @@ To make a local version of a feature branch, use the same command as above with 
 
 ### After the software is installed and the repo is cloned on your local machine:
 To check that the Mujoco simulation is working, run `python simple_rendering.py`, found within `KinovaGrasping/gym-kinova-gripper/`. This should show a rendering of the hand and object.
+
+To learn how to generate experiments, please see [How to run the code and experiments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments).
