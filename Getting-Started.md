@@ -1,8 +1,4 @@
-## Learning "near-contact" grasping strategy with Deep Reinforcement Learning
-
-This is an implementation of Deep Deterministic Policy Gradient from Demonstration (DDPGfD) to train a policy to perform "near-contact" grasping tasks, where object's starting position is random within graspable region. We took one "near-contact" strategy from [this paper](https://ieeexplore.ieee.org/document/8968468) as expert demonstration and train a RL controller to handle a variety of objects with random starting position. 
-
-This environment runs on [MuJoCo](http://www.mujoco.org/) with an intergration of [OpenAI gym](https://gym.openai.com/) to facilitate the data collection and traning process.
+# Welcome to the KinovaGrasping repo!
 
 **Follow the instructions below to get started.**
 
