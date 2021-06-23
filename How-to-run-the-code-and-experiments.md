@@ -1,11 +1,11 @@
 Experiments are run using [main_DDPGfD.py](https://github.com/OSUrobotics/KinovaGrasping/blob/master/gym-kinova-gripper/main_DDPGfD.py), which contains the main episode loop that controls the course of generating controller experience, conducting policy learning, and evaluating grasp trial performance. 
 
-Follow the outline in the [Experiment Run Overview](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#experiment-run-overview) to see how to determine the correct commands to use for running your experiment with `python main_DDPGfD.py`
+Follow the outline in the [How to run experiments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#How-to-run-experiments) to see how to determine the correct commands to use for running your experiment with `python main_DDPGfD.py`
 
 # Experiment run overview:
 1. [Core command-line arguments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#core-command-line-arguments)
 2. [Experiment output](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#Experiment-output)
-3. [Experiment run format](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#Experiment-run-format)
+3. [How to run experiments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments#How-to-run-experiments)
 
 # Core command-line arguments:
 
@@ -44,7 +44,7 @@ Follow the outline in the [Experiment Run Overview](https://github.com/OSUroboti
 
 # Experiment output:
 
-The output of each experiment can be found within `KinovaGrasping/gym-kinova-gripper/experiments/<mode>/<saving_dir>`, where the `<mode>` is determined by the type of experiment you are running.
+The output of each experiment can be found within `KinovaGrasping/gym-kinova-gripper/experiments/<mode>/<saving_dir>`, where the `<mode>` is determined by the type of experiment you are running. If you produce multiple experiments with the same `<saving_dir>` name, each new experiment can be found in a date-stamped folder within `<saving_dir>/`.
 
 Within `KinovaGrasping/gym-kinova-gripper/experiments/<mode>/<saving_dir>`, the following folders will be generated during from an experiment run:
 
@@ -62,7 +62,10 @@ Within `KinovaGrasping/gym-kinova-gripper/experiments/<mode>/<saving_dir>`, the 
 
 **`/replay_buffer`**: Contains the replay buffer as a set of numpy arrays (state, action, next_state, etc.) from the course of the experiment
 
-# Experiment run format:
+# How to run experiments
+
+First, download the latest copy of the `experiments/` folder from the [Reinforcement Learning Box directory](https://oregonstate.box.com/s/56iyngvuzdjhrjhex9odgmb0x4vg32dd). Place the `experiments/` folder within `KinovaGrasping/gym-kinova-gripper/`. The experiments folder contains the latest controller experience and policies needed to generate the following experiments.
+
 Each of the following commands will run a specific experiment type. Please replace the **`<saving_dir>`** with your desired saving directory name. 
 
 ## Controller data generation
