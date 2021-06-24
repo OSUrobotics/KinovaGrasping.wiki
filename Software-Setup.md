@@ -1,7 +1,7 @@
 Install each of the following (in-order) to set up the required software needed to generate the Mujoco simulation. 
 
 ### Python (version 3.6+)
-- Download python (at least version 3.6 or higher) from: `https://www.python.org/downloads/`
+- Download python (at least version 3.6 or higher) from: [Python Downloads](https://www.python.org/downloads/)
 
 ### Pytorch (version 1.2.0)
 - Follow the installation instructions found at: [Pytorch 1.2.0](https://pytorch.org/)
