@@ -101,7 +101,11 @@ The following are examples of training the policy with each of the variation inp
 
 **Variation Input (Baseline + HOV):** Medium Cube, Normal (0 deg.) hand orientation, With Hand Orientation Variation (HOV)
 
+**Template:**
 `python main_DDPGfD.py --saving_dir <saving_dir_name>`**`--hand_orientation normal --shapes CubeM --with_orientation_noise True`**`--expert_replay_file_path "./experiments/<controller_name>/with_noise/no_grasp/" --agent_replay_buffer_path "./experiments/pre-train/<pre-train_saving_dir>/replay_buffer/" --pretrain_policy_path "./experiments/pre-train/<pre-train_saving_dir>/policy/pre-train_DDPGfD_kinovaGrip" --max_episode 10000 `**`--controller_type policy --mode train`**
+
+**To recreate training with the Variable-Speed controller with the most current policy within the `experiments/` folder:**
+`python main_DDPGfD.py --saving_dir Train_Baseline_HOV --hand_orientation normal --shapes CubeM --with_orientation_noise True --expert_replay_file_path "./experiments/position-dependent/with_noise/no_grasp/" --agent_replay_buffer_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/replay_buffer/" --pretrain_policy_path "./experiments/pre-train/Pretrain_PD_Baseline_3k/policy/pre-train_DDPGfD_kinovaGrip" --max_episode 10000 --controller_type policy --mode train`
 
 ### Shapes + HOV:
 
