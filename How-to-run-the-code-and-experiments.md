@@ -73,20 +73,20 @@ Each of the following commands will run a specific experiment type. Please repla
 
 **Variation Input (Baseline):** Medium Cube, Normal (0 deg.) hand orientation, No Hand Orientation Variation (HOV)
 
-`python mainDDPGfD.py --saving_dir <saving_dir_name>`**`--hand_orientation normal --shapes CubeM --with_grasp_reward False`**`--with_orientation_noise False --max_episode 5000 `**`--controller_type naive --mode naive`**
+`python main_DDPGfD.py --saving_dir <saving_dir_name>`**`--hand_orientation normal --shapes CubeM --with_grasp_reward False`**`--with_orientation_noise False --max_episode 5000 `**`--controller_type naive --mode naive`**
 
 ### Variable-Speed Controller:
 
 **Variation Input (Baseline):** Medium Cube, Normal (0 deg.) hand orientation, No Hand Orientation Variation (HOV)
 
-`python mainDDPGfD.py --saving_dir <saving_dir_name>`**`--hand_orientation normal --shapes CubeM --with_grasp_reward False`**`--with_orientation_noise False --max_episode 5000 `**`--controller_type position-dependent --mode position-dependent`**
+`python main_DDPGfD.py --saving_dir <saving_dir_name>`**`--hand_orientation normal --shapes CubeM --with_grasp_reward False`**`--with_orientation_noise False --max_episode 5000 `**`--controller_type position-dependent --mode position-dependent`**
 
 ## Pre-train
 When pre-training the policy, you may determine the source of the expert experience through the `--expert_replay_file_path`.
 
 **Variation Input (Baseline):** Medium Cube, Normal (0 deg.) hand orientation, No Hand Orientation Variation (HOV)
 
-`--saving_dir <saving_dir_name>`**`--hand_orientation normal --shapes CubeM --with_orientation_noise False`**`--expert_replay_file_path "./experiments/<controller_name>/with_noise/no_grasp/" --with_grasp_reward False --max_episode 3000 `**`--controller_type policy --mode pre-train`**
+`main_DDPGfD.py --saving_dir <saving_dir_name>`**`--hand_orientation normal --shapes CubeM --with_orientation_noise False`**`--expert_replay_file_path "./experiments/<controller_name>/with_noise/no_grasp/" --with_grasp_reward False --max_episode 3000 `**`--controller_type policy --mode pre-train`**
 
 ## Train
 The following are examples of training the policy with each of the variation input types. For conducting a training experiment, you must determine the `pre-trained policy`, `agent replay buffer`, and `expert replay buffer` paths, otherwise they will be set to `None`.
