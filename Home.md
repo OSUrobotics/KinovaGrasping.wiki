@@ -9,9 +9,11 @@ This environment runs on [MuJoCo](http://www.mujoco.org/) with an intergration o
 * [Software Setup](https://github.com/OSUrobotics/KinovaGrasping/wiki/Software-Setup)
 * [How to run the code and experiments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments)
 * [Data and input variations](https://github.com/OSUrobotics/KinovaGrasping/wiki/Data-and-input-variations)
-* Reinforcement Learning structure
-> * PID Controllers
-> * Policy learning
-> * Evaluation
+* [Reinforcement Learning](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning)
+> * [DDPGfD Algorithm](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#ddpgfd-algorithm)
+> * [Policy Training](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#policy-training)
+> * [Training Pipeline](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#training-pipeline)
+> * [Controllers](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#controllers)
+> * [Evaluation](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#evaluation)
 * Software development structure
 * Common issues + fixes
