@@ -1,4 +1,4 @@
-Reinforcement Learning Overview
+# Reinforcement Learning Overview
 1. [DDPGfD Algorithm](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#ddpgfd-algorithm)
 2. [Policy Training](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#policy-training)
 3. [Training Pipeline](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#training-pipeline)
