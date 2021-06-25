@@ -15,5 +15,6 @@ This environment runs on [MuJoCo](http://www.mujoco.org/) with an intergration o
 > * [Training Pipeline](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#training-pipeline)
 > * [Controllers](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#controllers)
 > * [Evaluation](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#evaluation)
+* **Video Explanations and Tutorials**
 * Software development structure
 * Common issues + fixes
