@@ -1,6 +1,6 @@
 This page contains videos explaining the concepts in the training process and tutorials on how to run portions of the code.
 
-_**Recommended to replay the videos at 1.5x speed. **_
+**It is recommended to replay these videos at 1.5x speed.**
 
 **[Conducting an episode](https://media.oregonstate.edu/media/t/1_21h35w4w)**
 
