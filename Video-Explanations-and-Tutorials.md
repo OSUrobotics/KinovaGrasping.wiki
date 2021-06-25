@@ -1,6 +1,10 @@
 This page contains videos explaining the concepts in the training process and tutorials on how to run portions of the code.
 
-[DDPGfD Overview](https://media.oregonstate.edu/media/t/1_uw8grxsl)
+**[DDPGfD Overview](https://media.oregonstate.edu/media/t/1_uw8grxsl)**
+Topics:
+* DDPGfD algorithm
+* Actor/Critic network setup
+* Behavior Cloning loss
 > This video compares the DDPGfD algorithm to our current implementation. It also discusses some of the additions we have made (Behavior Cloning loss).
 > * The references to the slides and papers from this meeting can be found here:
 > * [DDPGfD Presentation Slides](https://docs.google.com/presentation/d/1xjnzX-ezVzLufU-CDmdiRDsk8aiiSDw_zUGxFzvtnBc/edit?usp=sharing)
@@ -8,7 +12,7 @@ This page contains videos explaining the concepts in the training process and tu
 > * [Behavior Cloning Loss Presentation Slides](https://docs.google.com/presentation/d/1uawxLmts0MZFQgntt--Xe6o1VrGKhtsXpEfz485BlJ4/edit?usp=sharing)
 > * [Behavior Cloning Loss Research Paper](https://arxiv.org/pdf/1910.04281.pdf)
 
-[Conducting an episode](https://media.oregonstate.edu/media/t/1_21h35w4w)
+**[Conducting an episode](https://media.oregonstate.edu/media/t/1_21h35w4w)**
 > Topics:
 * Input/Ouput of experiments
 * Episode Loop Structure (Grasping + Lifting Stages)
