@@ -12,7 +12,7 @@
 
 **Step 4:** Use the Slack channel (`#questions_help` Slack Channel ID: C0262KK1K62) to ask questions or get help! :)
 
-Large files can be found in the Box folder: [RL Box folder](https://oregonstate.box.com/s/fafng84g4zhzgdacvx5ptqym238sdagi)
+Large files and the current set of experiment output can be found in the Box folder: [RL Box folder](https://oregonstate.box.com/s/fafng84g4zhzgdacvx5ptqym238sdagi)
 
 ## Reinforcement Learning Paper:
 
