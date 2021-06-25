@@ -10,7 +10,7 @@
 
 > Note: [Video Explanations and Tutorials](https://github.com/OSUrobotics/KinovaGrasping/wiki/Video-Explanations-and-Tutorials) are helpful when first getting started with the code
 
-**Step 4:** Use the Slack channel (#questions_help) to ask questions or get help! :)
+**Step 4:** Use the Slack channel (#questions_help Slack Channel ID: C0262KK1K62) to ask questions or get help! :)
 
 Large files can be found in the Box folder: [RL Box folder](https://oregonstate.box.com/s/fafng84g4zhzgdacvx5ptqym238sdagi)
 
