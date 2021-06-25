@@ -2,7 +2,7 @@ This page contains videos explaining the concepts in the training process and tu
 
 **_Recommended to replay these videos at 1.5x speed._**
 
-**[Conducting an episode](https://media.oregonstate.edu/media/t/1_21h35w4w)**
+**[Video: Conducting an episode](https://media.oregonstate.edu/media/t/1_21h35w4w)**
 
 Topics:
 * Input/Ouput of experiments
@@ -10,7 +10,7 @@ Topics:
 * Variable Speed Controller example run
 > This video goes through how we conduct our episode loop (grasping + lifting stages) through an example using an example of the Variable-Speed controller. > It also takes a look at how we get our action from our controllers through the `get_action()` function located in `expert_data.py`. Through this tutorial, we are also able to see how the code starts from the command line input, sets up the directory structure for each run, and finally generates the saved output (coordinates and plots). _Note: At the end of the video, the recommended python editor is Pycharm_ (not Pytorch lol!)
 
-**[DDPGfD Overview](https://media.oregonstate.edu/media/t/1_uw8grxsl)**
+**[Video: DDPGfD Overview](https://media.oregonstate.edu/media/t/1_uw8grxsl)**
 
 Topics:
 * DDPGfD algorithm
@@ -23,7 +23,7 @@ Topics:
 > * [Behavior Cloning Loss Presentation Slides](https://docs.google.com/presentation/d/1uawxLmts0MZFQgntt--Xe6o1VrGKhtsXpEfz485BlJ4/edit?usp=sharing)
 > * [Behavior Cloning Loss Research Paper](https://arxiv.org/pdf/1910.04281.pdf)
 
-[Training the Policy (Sample and Update -- Conceptual Diagram)](https://media.oregonstate.edu/media/t/1_bnw9fw2e)
+[Video: Training the Policy (Sample and Update -- Conceptual Diagram)](https://media.oregonstate.edu/media/t/1_bnw9fw2e)
 
 Topics:
 * Sampling from the replay buffer (agent and expert)
@@ -32,7 +32,7 @@ Topics:
 > This video goes through the diagram that displays our current process for how we train the policy. Training the policy includes: sampling experience (trajectories) from the replay buffer and updating the network weights based on minimizing the loss between the target and current actor-critic networks. 
 > Miro Board (with original diagram): 
 
-[Training Pipeline + How to run each stage](https://media.oregonstate.edu/media/t/1_rdg3bemk)
+[Video: Training Pipeline + How to run each stage](https://media.oregonstate.edu/media/t/1_rdg3bemk)
 
 Topics:
 * RL Training Pipeline (Controller-->Pre-training-->Training)
