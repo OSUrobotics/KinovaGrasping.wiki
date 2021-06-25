@@ -6,7 +6,9 @@
 
 **Step 2:** Follow the [Software Setup](https://github.com/OSUrobotics/KinovaGrasping/wiki/Software-Setup) instructions
 
-**Step 3:** Follow the [How to run the code and experiments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments) tutorial --> Noe: [Video Explanations and Tutorials](https://github.com/OSUrobotics/KinovaGrasping/wiki/Video-Explanations-and-Tutorials) are helpful when first getting started with the code
+**Step 3:** Follow the [How to run the code and experiments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments) tutorial
+
+> Note: [Video Explanations and Tutorials](https://github.com/OSUrobotics/KinovaGrasping/wiki/Video-Explanations-and-Tutorials) are helpful when first getting started with the code
 
 **Step 4:** Use the Slack channel (#questions_help) to ask questions or get help! :)
 
