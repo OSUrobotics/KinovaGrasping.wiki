@@ -23,7 +23,7 @@ Topics:
 > * [Behavior Cloning Loss Presentation Slides](https://docs.google.com/presentation/d/1uawxLmts0MZFQgntt--Xe6o1VrGKhtsXpEfz485BlJ4/edit?usp=sharing)
 > * [Behavior Cloning Loss Research Paper](https://arxiv.org/pdf/1910.04281.pdf)
 
-[Video: Training the Policy (Sample and Update -- Conceptual Diagram)](https://media.oregonstate.edu/media/t/1_bnw9fw2e)
+**[Video: Training the Policy (Sample and Update -- Conceptual Diagram)](https://media.oregonstate.edu/media/t/1_bnw9fw2e)**
 
 Topics:
 * Sampling from the replay buffer (agent and expert)
@@ -32,7 +32,7 @@ Topics:
 > This video goes through the diagram that displays our current process for how we train the policy. Training the policy includes: sampling experience (trajectories) from the replay buffer and updating the network weights based on minimizing the loss between the target and current actor-critic networks. 
 > Miro Board (with original diagram): 
 
-[Video: Training Pipeline + How to run each stage](https://media.oregonstate.edu/media/t/1_rdg3bemk)
+**[Video: Training Pipeline + How to run each stage](https://media.oregonstate.edu/media/t/1_rdg3bemk)**
 
 Topics:
 * RL Training Pipeline (Controller-->Pre-training-->Training)
