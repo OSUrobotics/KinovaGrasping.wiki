@@ -23,4 +23,20 @@ Topics:
 > * [Behavior Cloning Loss Presentation Slides](https://docs.google.com/presentation/d/1uawxLmts0MZFQgntt--Xe6o1VrGKhtsXpEfz485BlJ4/edit?usp=sharing)
 > * [Behavior Cloning Loss Research Paper](https://arxiv.org/pdf/1910.04281.pdf)
 
-Training Pipeline
+[Training the Policy (Sample and Update -- Conceptual Diagram)](https://media.oregonstate.edu/media/t/1_bnw9fw2e)
+
+Topics:
+* Sampling from the replay buffer (agent and expert)
+* Sampling N-steps
+* Updating the policy
+> This video goes through the diagram that displays our current process for how we train the policy. Training the policy includes: sampling experience (trajectories) from the replay buffer and updating the network weights based on minimizing the loss between the target and current actor-critic networks. 
+> Miro Board (with original diagram): 
+
+[Training Pipeline + How to run each stage](https://media.oregonstate.edu/media/t/1_rdg3bemk)
+
+Topics:
+* RL Training Pipeline (Controller-->Pre-training-->Training)
+* Variation input (Baseline, Baseline + HOV, Shapes + HOV, Sizes + HOV, Orientations + HOV)
+* Changing the command-line input based on the experiment type (Controller/Policy, Variation input)
+> This video steps through the training pipeline starting with the controllers, followed by pre-training, and finally training the policy with varied inputs. For each stage, we take a look at example commands that can be used to generate experiments within the training pipeline.
+* [RL Training Pipeline + Example commands Presentation Slides](https://docs.google.com/presentation/d/19LNvAaL9xX_FK6zbrM65Wh1h1hLYcIlIiaGBcQmicu0/edit?usp=sharing)
