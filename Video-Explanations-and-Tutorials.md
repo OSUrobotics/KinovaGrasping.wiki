@@ -35,7 +35,7 @@ Topics:
 * Sampling N-steps
 * Updating the policy
 > This video goes through the diagram that displays our current process for how we train the policy. Training the policy includes: sampling experience (trajectories) from the replay buffer and updating the network weights based on minimizing the loss between the target and current actor-critic networks. 
-> [Miro Board (with original diagram)](https://miro.com/app/board/o9J_lKpRkU0=/)
+>* [Miro Board (with original diagram)](https://miro.com/app/board/o9J_lKpRkU0=/)
 
 ### **[Video: Training Pipeline + How to run each stage](https://media.oregonstate.edu/media/t/1_rdg3bemk)**
 
