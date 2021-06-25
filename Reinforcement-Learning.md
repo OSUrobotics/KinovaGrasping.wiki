@@ -1,4 +1,4 @@
-# **Page under construction!!**
+**Page under construction!!**
 
 # Reinforcement Learning Pipeline Overview
 1. [DDPGfD Algorithm](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#ddpgfd-algorithm)
