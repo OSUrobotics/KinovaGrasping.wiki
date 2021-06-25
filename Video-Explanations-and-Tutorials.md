@@ -8,7 +8,12 @@ Topics:
 * Input/Ouput of experiments
 * Episode Loop Structure (Grasping + Lifting Stages)
 * Variable Speed Controller example run
-> This video goes through how we conduct our episode loop (grasping + lifting stages) through an example using an example of the Variable-Speed controller. > It also takes a look at how we get our action from our controllers through the `get_action()` function located in `expert_data.py`. Through this tutorial, we are also able to see how the code starts from the command line input, sets up the directory structure for each run, and finally generates the saved output (coordinates and plots). _Note: At the end of the video, the recommended python editor is Pycharm_ (not Pytorch lol!)
+> This video goes through how we conduct our episode loop (grasping + lifting stages) through an example using an example of the Variable-Speed controller. 
+> It also takes a look at how we get our action from our controllers through the `get_action()` function located in `expert_data.py`. Through this tutorial, we are also able to see how the code starts from the command line input, sets up the directory structure for each run, and finally generates the saved output (coordinates and plots).
+> _Note: At the end of the video, the recommended python editor is Pycharm_ (not Pytorch lol!)
+
+> Example command:
+> `python main_DDPGfD.py --saving_dir Short_run_Variable_Speed_Controller --hand_orientation normal --shapes CubeM --with_orientation_noise False --controller_type position-dependent --max_episode 5 --mode position-dependent`
 
 ### **[Video: DDPGfD Overview](https://media.oregonstate.edu/media/t/1_uw8grxsl)**
 
