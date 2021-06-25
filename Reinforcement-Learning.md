@@ -8,12 +8,10 @@
 5. [Evaluation](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning-structure/_edit#evaluation)
 
 # DDPGfD Algorithm
-![](https://github.com/OSUrobotics/KinovaGrasping/blob/devel/wiki_figures/DDPGfD_diagram.PNG)
+
 # Policy Training
-![](https://github.com/OSUrobotics/KinovaGrasping/blob/devel/wiki_figures/policy_training.PNG)
-![](https://github.com/OSUrobotics/KinovaGrasping/blob/devel/wiki_figures/sample_update.PNG)
+
 # Training Pipeline
-![](https://github.com/OSUrobotics/KinovaGrasping/blob/devel/wiki_figures/training_pipeline.PNG)
 
 # Controllers
 
