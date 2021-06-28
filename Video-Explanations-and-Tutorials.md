@@ -58,7 +58,9 @@ The references to the slides from this meeting can be found here:
 * [Final Defense Results](https://drive.google.com/file/d/1jSXjlT0qBaJVkKunVsiNObhQqvpH3OBH/view?usp=sharing)
 
 ### **[Video: Evaluating the Trained Policies -- General Overview](https://media.oregonstate.edu/media/t/1_ppsedbkf)**
-* How to evaluate grasping strategies of the trained policies (general overview of the evaluation process)
+Topics:
+* General overview of the evaluation process
+* How to evaluate grasping strategies of the trained policies over the learning period
 > This video continues from the "Analyzing Training Pipeline Results -- Pre-training" to give a general overview of how we evaluate the grasping performance of the trained policies. This includes how we use both the output from training the policy (learning curves) and from evaluating the policy (heatmaps) with the grasp trial success rate to determine how the performance of the policy changes over time. This performance is examined per each Variation Input type (Baseline, Baseline + HOV, Shapes + HOV, etc.) to then determine patterns in grasping strategies. 
 
 Note: this video is not up to date with the most recent results, so this just gives an overview of our evaluation strategy.
