@@ -51,13 +51,17 @@ Topics:
 Topics:
 * Base controller versus policy performance
 * Examine policy performance over the course of learning (Pre-trained policy)
-> This video goes through how we go about examining the controller performance with the policy performance, specifically the pre-trained policy. When analyzing the policy performance, we examine the learning curves (avg. reward, critic loss, actor loss) over the course of the training period. For examining grasping performance, we take a look at the areas of success (heatmaps) and the finger velocities (velocity plots and renderings) to compare the controllers versus the policy. 
-> * The references to the slides from this meeting can be found here:
-> * [RL Training Pipeline](https://docs.google.com/presentation/d/19LNvAaL9xX_FK6zbrM65Wh1h1hLYcIlIiaGBcQmicu0/edit?usp=sharing)
-> * [Final Defense Results](https://drive.google.com/file/d/1jSXjlT0qBaJVkKunVsiNObhQqvpH3OBH/view?usp=sharing)
+> This video goes through how we go about examining the controller performance with the policy performance, specifically the pre-trained policy. When analyzing the policy performance, we examine the learning curves (avg. reward, critic loss, actor loss) over the course of the training period. For examining grasping performance, we take a look at the areas of success (heatmaps) and the finger velocities (velocity plots and renderings) to compare the controllers versus the policy.
+
+The references to the slides from this meeting can be found here:
+* [RL Training Pipeline](https://docs.google.com/presentation/d/19LNvAaL9xX_FK6zbrM65Wh1h1hLYcIlIiaGBcQmicu0/edit?usp=sharing)
+* [Final Defense Results](https://drive.google.com/file/d/1jSXjlT0qBaJVkKunVsiNObhQqvpH3OBH/view?usp=sharing)
 
 ### **[Video: Evaluating the Trained Policies -- General Overview](https://media.oregonstate.edu/media/t/1_ppsedbkf)**
 * How to evaluate grasping strategies of the trained policies (general overview of the evaluation process)
-> This video continues from the "Analyzing Training Pipeline Results -- Pre-training" to give a general overview of how we evaluate the grasping performance of the trained policies. This includes how we use both the output from training the policy (learning curves) and from evaluating the policy (heatmaps) with the grasp trial success rate to determine how the performance of the policy changes over time. This performance is examined per each Variation Input type (Baseline, Baseline + HOV, Shapes + HOV, etc.) to then determine patterns in grasping strategies. Note: this video is not up to date with the most recent results, so this just gives an overview of our evaluation strategy.
-> * The references to the slides from this meeting can be found here:
-> * [Evaluation Plan + Results](https://docs.google.com/presentation/d/1mGgoU-eD95bt9iOcKhS_aLJt9XctMEwJA7p_spbJriU/edit?usp=sharing)
+> This video continues from the "Analyzing Training Pipeline Results -- Pre-training" to give a general overview of how we evaluate the grasping performance of the trained policies. This includes how we use both the output from training the policy (learning curves) and from evaluating the policy (heatmaps) with the grasp trial success rate to determine how the performance of the policy changes over time. This performance is examined per each Variation Input type (Baseline, Baseline + HOV, Shapes + HOV, etc.) to then determine patterns in grasping strategies. 
+
+Note: this video is not up to date with the most recent results, so this just gives an overview of our evaluation strategy.
+
+The references to the slides from this meeting can be found here:
+* [Evaluation Plan + Results](https://docs.google.com/presentation/d/1mGgoU-eD95bt9iOcKhS_aLJt9XctMEwJA7p_spbJriU/edit?usp=sharing)
