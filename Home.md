@@ -7,7 +7,7 @@ This environment runs on [MuJoCo](http://www.mujoco.org/) with an intergration o
 ## Table of Contents
 * [Getting Started](https://github.com/OSUrobotics/KinovaGrasping/wiki/Getting-Started)
 * [Software Setup](https://github.com/OSUrobotics/KinovaGrasping/wiki/Software-Setup)
-> * Common issues + fixes
+> * [Common Issues + Fixes](https://github.com/OSUrobotics/KinovaGrasping/wiki/Software-Setup#common-issues-and-fixes)
 * [How to run the code and experiments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments)
 * [Data and input variations](https://github.com/OSUrobotics/KinovaGrasping/wiki/Data-and-input-variations)
 * [Reinforcement Learning Overview](https://github.com/OSUrobotics/KinovaGrasping/wiki/Reinforcement-Learning)
