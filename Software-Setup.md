@@ -4,6 +4,11 @@ If you have never used git before, follow the [GitHub Quickstart instructions](h
 
 To continue to the next steps, please make sure you have the latest version of git installed from the [Git Downloads page](https://git-scm.com/downloads).
 
+**Table of Contents:**
+1. [Software installation](https://github.com/OSUrobotics/KinovaGrasping/wiki/Software-Setup/_edit#software-installation)
+2. [Getting started with the KinovaGrasping repo](https://github.com/OSUrobotics/KinovaGrasping/wiki/Software-Setup/_edit#get-started-with-the-kinovagrasping-repo)
+3. [Common issues + Fixes](https://github.com/OSUrobotics/KinovaGrasping/wiki/Software-Setup/_edit#common-issues-and-fixes)
+
 ## Software installation
 
 ### Python (version 3.6+)
