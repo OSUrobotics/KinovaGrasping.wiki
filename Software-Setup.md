@@ -4,6 +4,8 @@ If you have never used git before, follow the [GitHub Quickstart instructions](h
 
 To continue to the next steps, please make sure you have the latest version of git installed from the [Git Downloads page](https://git-scm.com/downloads).
 
+## Software installation
+
 ### Python (version 3.6+)
 - Download python (at least version 3.6 or higher) from: [Python Downloads](https://www.python.org/downloads/)
 
@@ -105,7 +107,7 @@ Now you can use mujoco with python by…
 `import mujoco_py`
 
 
-### Get started with the KinovaGrasping repo
+## Get started with the KinovaGrasping repo
 After you have installed all required software, clone this repository to your local machine:
 
 `git clone git@github.com:OSUrobotics/KinovaGrasping.git`
