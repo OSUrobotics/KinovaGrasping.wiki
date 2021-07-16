@@ -21,14 +21,11 @@ Follow the installation instructions based on your system type. It is recommende
 **1. Download and install Miniconda**: [Full Miniconda installation instructions](https://conda.io/projects/conda/en/latest/user-guide/install/index.html)
 
 **If getting setup on the server:**
-
-Miniconda Linux installers: [Linux installers](https://docs.conda.io/en/latest/miniconda.html#linux-installers)
-
-Download the Linux version locally (Miniconda3-latest-Linux-x86_64.sh) then copy it over to your location on the server
-> Example: `scp Miniconda3-latest-Linux-x86_64.sh /nfs/stak/users/<your_onid_username>/`
-
-Then, within your area on the server, continue with the installation instructions: [Linux installation instructions](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
-> Next up would be to run `bash Miniconda3-latest-Linux-x86_64.sh` to install Miniconda
+> Miniconda Linux installers: [Linux installers](https://docs.conda.io/en/latest/miniconda.html#linux-installers)
+> * Download the Linux version locally (Miniconda3-latest-Linux-x86_64.sh) then copy it over to your location on the server
+> * Example: `scp Miniconda3-latest-Linux-x86_64.sh /nfs/stak/users/<your_onid_username>/`
+> * Then, within your area on the server, continue with the installation instructions: [Linux installation instructions](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
+> * Next up would be to run `bash Miniconda3-latest-Linux-x86_64.sh` to install Miniconda
 
 
 Continue to follow the installation instructions for your machine until installation is complete (either locally or on the server).
