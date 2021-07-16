@@ -4,12 +4,41 @@ If you have never used git before, follow the [GitHub Quickstart instructions](h
 
 To continue to the next steps, please make sure you have the latest version of git installed from the [Git Downloads page](https://git-scm.com/downloads).
 
-### Miniconda (or Anaconda)
-Follow the installation instructions based on your system type. It is recommended to install Miniconda (Anaconda requires much more space).
-- [Miniconda installation instructions](https://conda.io/projects/conda/en/latest/user-guide/install/index.html)
-
 ### Python (version 3.6+)
 - Download python (at least version 3.6 or higher) from: [Python Downloads](https://www.python.org/downloads/)
+
+### Miniconda (or Anaconda)
+Conda allows us to create a python environment with the needed packages for this project. 
+Follow the installation instructions based on your system type. It is recommended to install Miniconda (Anaconda requires much more space)
+
+**1. Download and install Miniconda**: [Full Miniconda installation instructions](https://conda.io/projects/conda/en/latest/user-guide/install/index.html)
+
+**If getting setup on the server:**
+
+Miniconda Linux installers: [Linux installers](https://docs.conda.io/en/latest/miniconda.html#linux-installers)
+
+Download the Linux version locally (Miniconda3-latest-Linux-x86_64.sh) then copy it over to your location on the server
+> Example: `scp Miniconda3-latest-Linux-x86_64.sh /nfs/stak/users/<your_onid_username>/`
+
+Then, within your area on the server, continue with the installation instructions: [Linux installation instructions](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
+> Next up would be to run `bash Miniconda3-latest-Linux-x86_64.sh` to install Miniconda
+
+
+Continue to follow the installation instructions for your machine until installation is complete (either locally or on the server).
+
+
+**2. Create a Conda environment** [How to create a conda environment](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands).
+
+For this project, we will be creating a Python 3.6 (or above) environment. 
+
+Replace <env_name> with your desired environment name:
+`conda create -n <env_name> python=3.6`
+
+**3. Activate your Conda environment.**
+
+You can activate your conda environment by: `conda activate <env_name>`, or deactivate your environment by: `conda activate <env_name>`
+
+Once you have successfully installed Miniconda and have activated your Python environment, continue with the rest of the installation instructions within your environment.
 
 ### Pytorch (version 1.2.0)
 - Follow the installation instructions found at: [Pytorch 1.2.0](https://pytorch.org/)
@@ -83,7 +112,9 @@ After you have installed all required software, clone this repository to your lo
 
 Open a terminal on your local machine, and change your directory to the location of the repo:
 
-`cd <local_machine_repo_path>/KinovaGrasping/`
+`cd <machine_repo_path>/KinovaGrasping/`
+
+Now that you are within the repo, we will want to install the required packages. change directories to `cd <local_machine_repo_path>/KinovaGrasping/gym-kinova-gripper` and run: `python setup.py install`. With all required packages installed, you are now able to start working with the code base.
 
 You will start out on the master branch (Run `git branch` to see the branches on your local machine). This is the main version of the code that has been reviewed by those in the lab. Development is done using the `devel` branch, so you should first switch over to `devel` before making changes to the code (see below).
 
