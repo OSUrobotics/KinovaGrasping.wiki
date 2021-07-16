@@ -136,17 +136,4 @@ In our case, we can start by switching to the devel branch through: `git checkou
 To make a local version of a feature branch, use the same command as above with the name of the feature branch. (`git checkout -b <feature_branch> origin/<feature_branch>`)
 
 ### After the software is installed and the repo is cloned on your local machine:
-To check that the Mujoco simulation is working, run `python simple_rendering.py`, found within `KinovaGrasping/gym-kinova-gripper/`. This should show a rendering of the hand and object.
-
-**To learn how to generate experiments, please see [How to run the code and experiments](https://github.com/OSUrobotics/KinovaGrasping/wiki/How-to-run-the-code-and-experiments).**
-
-# Common issues and fixes
-## GitHub
-* **Error: Unable to clone the repository**
-
-Ensure that you have the proper access rights. If you have not been added to the list of approved repo editors, please reach out to others on the team to gain access. They will add you as either an Admin (full access) or write permissions (able to edit code in the repo). 
-* **Error: git command not found**
-
-Install the latest version of git from the [Git Downloads page](https://git-scm.com/downloads). Open a new terminal after it is installed, change directories to the location on your machine where you would like the repo to be stored, then try cloning the repo again:  `git@github.com:OSUrobotics/KinovaGrasping.git` 
-
-## Mujoco_py
+To check that the Mujoco simulation is working, run `python simple_rendering
