@@ -4,6 +4,10 @@ If you have never used git before, follow the [GitHub Quickstart instructions](h
 
 To continue to the next steps, please make sure you have the latest version of git installed from the [Git Downloads page](https://git-scm.com/downloads).
 
+### Miniconda (or Anaconda)
+Follow the installation instructions based on your system type. It is recommended to install Miniconda (Anaconda requires much more space).
+- [Miniconda installation instructions](https://conda.io/projects/conda/en/latest/user-guide/install/index.html)
+
 ### Python (version 3.6+)
 - Download python (at least version 3.6 or higher) from: [Python Downloads](https://www.python.org/downloads/)
 
