@@ -42,7 +42,7 @@ Replace <env_name> with your desired environment name:
 
 You can activate your conda environment by: `conda activate <env_name>`, or deactivate your environment by: `conda activate <env_name>`
 
-Once you have successfully installed Miniconda and have activated your Python environment, continue with the rest of the installation instructions within your environment.
+Once you have successfully installed Miniconda and have activated your Python environment, continue with the rest of the installation instructions within your Conda Python environment.
 
 ### Pytorch (version 1.2.0)
 - Follow the installation instructions found at: [Pytorch 1.2.0](https://pytorch.org/)
