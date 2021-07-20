@@ -11,6 +11,8 @@ To continue to the next steps, please make sure you have the latest version of g
 
 ## Software installation
 
+Follow the instructions below OR checkout this tutorial with helpful code examples: [Mujoco and gym setup](https://www.chenshiyu.top/blog/2019/06/19/Tutorial-Installation-and-Configuration-of-MuJoCo-Gym-Baselines/). Follow along for part 1 and 2 (part 3 is not needed for our work). 
+
 ### Python (version 3.6+)
 - Download python (at least version 3.6 or higher) from: [Python Downloads](https://www.python.org/downloads/)
 
