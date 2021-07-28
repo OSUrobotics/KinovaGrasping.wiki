@@ -12,7 +12,7 @@ The hand orientations are composed of normal (0 deg. rotation), slanted (45 deg.
 ![](https://github.com/OSUrobotics/KinovaGrasping/blob/devel/wiki_figures/hov.PNG)
 
 ## Hand Orientation Variation (HOV)
-> Variation in the pose of the object for each hand orientation (normal, rotated, top) by (+/- 5  degrees), w.r.t. the palm. (See HOV outlined in the figure above)
+> Hand Orientation Variation (HOV) is the position of the hand given an additional rotation (ranging from +/- 5 degrees), w.r.t. the palm, from the original hand orientation (normal (0 deg), rotated (68 deg), top (90 deg)). (See HOV outlined in the figure above)
 
 ### HOV hand-object pose dataset generation:
 1. Move the object within the graspable region of the hand
